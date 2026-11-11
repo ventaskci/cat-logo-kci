@@ -78,7 +78,7 @@ const PRODUCTS = [
     id: 9,
     name: "Papas Prefritas",
     category: "Congelados",
-    price: 5500,
+    price: 6000,
     image: "papa prefritas.png",
     description: "Papas prefritas McCain corte fino 7x7, 2,25kg.",
   },
