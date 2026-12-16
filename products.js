@@ -211,6 +211,13 @@ const PRODUCTS = [
   price: 4500,
   image: "Arrollado.jpg",
   description: "Arrollados Jamón Queso 10 unidades.",
-}
+},
+  {
+  id: 25
+  name: "Sopa instantánea"
+  category: "Abarrotes"
+  price: 1000
+  image: "Screenshot_20261216_180415_WhatsApp.jpg"
+  description: "Sopas instantánea traverso 2 x 1000"
 
 ];
